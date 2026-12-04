@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartHouse - Product Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">SmartHouse</div>
+        <p>Discover products you'll love</p>
+    </header>
+
+    <main class="container">
+
+        <section class="dashboard-heading">
+            <div>
+                <h1>Products</h1>
+                <p>Explore our latest collection</p>
+            </div>
+            <span id="productCount">0 products</span>
+        </section>
+
+        <!-- Search and Sorting -->
+        <section class="toolbar">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search products..."
+                aria-label="Search products"
+            >
+
+            <select id="sortSelect" aria-label="Sort products by price">
+                <option value="default">Sort By: Default</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+            </select>
+
+        </section>
+
+        <!-- Category Filters -->
+        <section class="category-section">
+            <h3>Categories</h3>
+            <div id="categoryButtons" class="category-buttons">
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="products-section">
+
+            <div id="productGrid" class="product-grid">
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                No products found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal" hidden>
+
+        <div
+            class="modal-content"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+        >
+
+            <button
+                id="closeModal"
+                class="close-button"
+                aria-label="Close product details"
+            >
+                &times;
+            </button>
+
+            <img id="modalImage" src="" alt="">
+
+            <div class="modal-details">
+
+                <span id="modalCategory" class="modal-category"></span>
+
+                <h2 id="modalTitle"></h2>
+
+                <p id="modalDescription"></p>
+
+                <p id="modalPrice" class="modal-price"></p>
+
+                <p id="modalRating"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SmartHouse | Product Catalog Dashboard</p>
+    </footer>
+
+</body>
+</html>
